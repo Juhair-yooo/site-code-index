@@ -48,7 +48,7 @@ git branch -M main
 git push -u origin main
 ```
 
-**Make the repo private.** This will hold pointers to — or copies of — your backend code, so it shouldn't be public.
+
 
 ## A note on secrets
 
