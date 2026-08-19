@@ -1,0 +1,23 @@
+# Add one entry per website you manage.
+#
+#   type: local  -> code lives inside this repo, under sites/<name>/
+#   type: repo   -> code lives in its own separate git repository
+#   type: server -> code currently only exists on the hosting server
+#
+# Copy one of the patterns below for each real site (indented under "sites:").
+#
+# example.com:
+#   type: local
+#   path: sites/example.com
+#
+# example.com:
+#   type: repo
+#   url: https://github.com/you/example-backend
+#
+# example.com:
+#   type: server
+#   host: ssh://you@example.com
+#   path: /var/www/example.com
+
+sites:
+
