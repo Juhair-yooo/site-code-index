@@ -1,0 +1,33 @@
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+credentials.json
+secrets.yaml
+secrets.yml
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Node
+node_modules/
+npm-debug.log
+
+# PHP / Composer
+vendor/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
