@@ -20,4 +20,10 @@
 #   path: /var/www/example.com
 
 sites:
-
+cat >> manifest.yaml << 'EOF'
+  web.telegram.org:
+    type: local
+    path: sites/web.telegram.org
+EOF
+mkdir -p sites/web.telegram.org
+python show.py web.telegram.org
